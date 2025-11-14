@@ -1,0 +1,329 @@
+/* Arquivo criado a partir dos estilos embutidos em index.html */
+:root {
+    --color-primary: #3b82f6;
+    --color-primary-dark: #1f2937;
+    --color-secondary: #f3f4f6;
+    --color-text-dark: #374151;
+    --color-text-light: #ffffff;
+}
+
+.demo-bar {
+    background-color: var(--color-primary-dark);
+    color: var(--color-text-light);
+    padding: 0.5rem 1rem;
+    text-align: center;
+    font-weight: 500;
+    font-size: 0.875rem;
+    width: 100%;
+    z-index: 1001;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.demo-site-banner {
+    background-color: #ff0000; /* Red background for prominence */
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+    height: 40px; /* Fixed height for calculation */
+    width: 100%;
+    /* Removed position: fixed; top: 0; left: 0; right: 0; z-index: 1002; */
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--color-secondary);
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    padding-top: 120px; /* 40px (banner) + 80px (navbar) */
+    color: var(--color-text-dark);
+    overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 100px; /* 40px (banner) + 60px (navbar on mobile) */
+    }
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--color-primary-dark);
+}
+
+.header-main {
+    /* No longer needs 'top' property as parent handles fixed positioning */
+}
+
+.navbar-main {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative; /* Added for positioning context of mobile menu */
+}
+
+.navbar-main .nav-link-page {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    padding: .5rem .75rem;
+    color: var(--color-text-dark);
+    font-weight: 500;
+    transition: all .3s;
+}
+
+.navbar-main .nav-link-page:hover,
+.navbar-main .nav-link-page.active {
+    color: var(--color-primary);
+    background-color: rgba(59, 130, 246, 0.05);
+    border-radius: 6px;
+}
+
+.mobile-menu .nav-link-page {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.125rem;
+    display: block;
+    padding: .75rem 1rem;
+    font-weight: 500;
+    color: var(--color-text-dark);
+}
+.mobile-menu .nav-link-page.active {
+    color: var(--color-primary);
+    background-color: rgba(59, 130, 246, 0.1);
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, var(--color-primary-dark) 0%, #374151 100%);
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--color-primary) !important;
+}
+
+.card-service {
+    background: white;
+    padding: 2rem;
+    border-radius: .75rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: all .3s ease-in-out;
+}
+.card-service:hover { 
+    transform: translateY(-10px); 
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.12); 
+}
+.card-service .icon-wrapper { 
+    width: 72px; 
+    height: 72px; 
+    border-radius: 9999px; 
+    background: var(--color-primary); 
+    color: white; 
+    display:flex; 
+    align-items:center; 
+    justify-content:center; 
+    font-size:1.75rem; 
+    margin-bottom:1.5rem; 
+    transition: all .3s ease-in-out;
+}
+.card-service:hover .icon-wrapper { 
+    background: var(--color-primary-dark); 
+    transform: scale(1.1) rotate(15deg); 
+}
+
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25D366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.whatsapp-float:hover { 
+    transform: scale(1.1); 
+    box-shadow: 4px 4px 20px rgba(0,0,0,0.3);
+}
+
+.btn-3d {
+    padding-left: 2rem; padding-right:2rem; padding-top:.75rem; padding-bottom:.75rem;
+    background: var(--color-primary);
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 600;
+    border-radius: .5rem;
+    box-shadow: 0 10px 20px rgba(59,130,246,0.15);
+    display:inline-block;
+    transition: all .3s ease-in-out;
+}
+.btn-3d:hover { 
+    background:#2563eb; 
+    box-shadow: 0 18px 30px rgba(59,130,246,0.25); 
+    transform: translateY(-3px);
+}
+
+/* Botão gigante para a demonstração na home */
+.btn-giant {
+    display: inline-block;
+    padding: 1.25rem 2.5rem;
+    font-size: 1.75rem;
+    font-weight: 800;
+    border-radius: 0.75rem;
+    background: linear-gradient(90deg, #111827 0%, #0f172a 100%);
+    color: #fff;
+    box-shadow: 0 20px 40px rgba(2,6,23,0.3);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    transition: all .3s ease-in-out;
+}
+.btn-giant:hover{ 
+    transform: translateY(-6px); 
+    box-shadow: 0 26px 50px rgba(2,6,23,0.45); 
+}
+
+@media (max-width: 640px) { /* Adjust for smaller mobile screens */
+    .btn-giant {
+        font-size: 1.25rem; /* Smaller font size */
+        padding: 1rem 2rem; /* Slightly smaller padding */
+    }
+}
+
+@media (max-width: 480px) { /* Adjust for very small mobile screens */
+    .demo-site-banner {
+        font-size: 1rem; /* Smaller font for banner */
+        height: 35px; /* Adjust height accordingly */
+        padding: 8px 0;
+    }
+    body {
+        padding-top: 95px; /* 35px (banner) + 60px (mobile navbar) */
+    }
+    h1 {
+        font-size: 2rem !important; /* Even smaller h1 */
+    }
+    h2 {
+        font-size: 1.75rem !important; /* Even smaller h2 */
+    }
+    p {
+        font-size: 1rem !important; /* Smaller paragraph text */
+    }
+    .btn-giant {
+        font-size: 1rem; /* Even smaller button font */
+        padding: 0.8rem 1.5rem; /* Smaller button padding */
+    }
+    section {
+        padding-top: 3rem !important; /* Smaller section padding */
+        padding-bottom: 3rem !important; /* Smaller section padding */
+    }
+    .card-service {
+        padding: 1.5rem; /* Smaller card padding */
+    }
+    .card-service .icon-wrapper {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    .whatsapp-float {
+        width: 45px;
+        height: 45px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 20px;
+    }
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        bottom: 70px;
+        right: 20px;
+        font-size: 16px;
+    }
+    .mobile-menu.is-open {
+        top: 95px; /* 35px (banner) + 60px (mobile navbar) */
+    }
+
+    .nav-logo {
+        font-size: 1.1rem !important; /* Even smaller logo font */
+    }
+}
+
+.back-to-top {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    bottom: 110px;
+    right: 45px;
+    background-color: var(--color-primary-dark);
+    color: var(--color-text-light);
+    border-radius: 50px;
+    text-align: center;
+    font-size: 20px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    z-index: 99;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.back-to-top:hover { 
+    background-color: var(--color-primary); 
+    transform: scale(1.1); 
+    box-shadow: 4px 4px 20px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 640px) { /* Adjust for smaller mobile screens */
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 24px;
+    }
+    .back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 80px; /* Adjust to be above whatsapp button */
+        right: 25px;
+        font-size: 18px;
+    }
+}
+
+/* pequenas correções de responsividade e utilitários extras */
+.container { max-width: 1200px; margin-left: auto; margin-right: auto; }
+.text-primary { color: var(--color-primary); }
+.text-primary-dark { color: var(--color-primary-dark); }
+.bg-primary { background-color: var(--color-primary); }
+
+.mobile-menu {
+    display: none;
+    background-color: #ffffff; /* Ensure it has a background */
+    padding-bottom: 1rem; /* Add some padding at the bottom */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Add shadow for depth */
+}
+
+.mobile-menu.is-open {
+    display: block;
+    position: absolute; /* Position it absolutely */
+    top: 100%; /* Position directly below the parent .navbar-main */
+    left: 0;
+    width: 100%;
+    z-index: 1001; /* Ensure it's above page content but below banner */
+}
+
+/* fim do arquivo */
+
+/* Forçar textos do rodapé para preto conforme solicitado */
+footer, footer * {
+    color: #000 !important;
+}
